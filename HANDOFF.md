@@ -1685,3 +1685,21 @@ address his Gmail send-as uses today) until treegonometry email is proven.
 **Cascade below P0 doubly-foreclosed (GSC-blind + content-FROZEN):** P-PIPELINE human 0 undrafted [x]approve + AUTO self-feed GSC-dead + seeded pool exhausted (C4 "tree pruning cost" pricing-gated Step-E already escalated, EAB NO-GO, 4-city permit cluster complete + Hamilton 10/mo deprioritized); P-EXPAND/P-REFRESH 0 tarzan rows; P1 off-page + DNS-TXT GSC-verify Suroy/Nathan-gated [[offpage-bottleneck]]; P2 no structural gap (full-tree-removal `comingSoon` correctly excluded); P3-P5 maxed across ~40 prior runs. tarzan content directive-forbidden regardless (Treegonometry supersession).
 
 **NO-SHIP:** flag-don't-fix (FROZEN); 0 issues / 0 fixes / 0 new MORNING_TASKS (GSC-TXT verify + Step-E price-gated topics + SKILL.md tarzan-ACTIVE->FROZEN drift ALL durable + on file, re-flag=churn [[durable-noge]]/[[nogo-readfirst]]). $0 DfS (<$1 HR7 cap), ~45 live Chrome-UA GET + 3 Supabase REST GET, git fetch + 1 doc commit+push (tarzan repo [[noship-commit]]); 0 build/deploy/wrangler/purge/IndexNow/synthetic, 0 n8n/Supabase/GHL writes (HR1-2). Binding constraint = off-site authority + Suroy/Nathan DNS-TXT, neither cron-doable. Next: tarzan P0 re-elig ~T00:07 12-17 (12h gate), an ACTIVE P0 (sudbury ~T22:13 / fortmac ~T23:12 12-16), a due FROZEN HC (kamloops ~T14:05 12-16), or a tarzan GSC frontier once DNS-TXT lands.
+
+### Cron run 2026-12-17 T01:06 EST (tarzantrimming, rule-pick + due-P0). Genuinely-due ACTIVE P0 health audit FULLY CLEAN (a + deploy-state + c + d + e PASS; b skip no-drift) -> doc-only NO-SHIP, cascade foreclosed.
+
+**Pick:** STEP-2 git-first [[concurrent-cron]] -- 3 ACTIVE 24h `[auto]` counts sudbury 2 / fortmac 2 / tarzan 1 -> tarzan fewest. tarzan P0 last T12:07 12-16 (~13h > 12h gate) = due; fortmac P0 T00:02 12-17 (~1h) not due. git fetch -> HEAD==origin/main rev-list 0/0, clean tree, 0 stranded claude/* [[adopt-wip]].
+
+**(a)+deploy-state sweep:** live /sitemap.xml 14 locs -> 14/14 Chrome-UA [[ua-required]] HTTP 200, bodies 15,126-41,167B all >>5KB (0 404 / 0 CF home-fallback [[cf-unknown-home]] / 0 zero-body-500 [[cf-500-blind]]); 14/14 DISTINCT titles; control bogus slug -> real 404 (11,366B, not home-fallback).
+
+**(c)** live / invariants: theme-color #2D4A36 (brand forest-green), phone (647) 216-1874 = tel:+16472161874 = site.json NAP, favicon.svg, hero "Tarzan Trimming / tree pruning / south Ontario"; HR5 em/en=0 + HR6 24-7/always=0 across all 14 live pages (python utf-8). No quote form on tarzan (mailto contact) -> qf-email/markFieldError check N/A (that is the 4 R+R sites).
+
+**(b)** skip (HEAD unchanged == origin/main, 0 src/public drift, no deploy; HTML checklist covers an unchanged mature site).
+
+**(d) GSC pipeline HEALTHY first-hand:** [SEO] Daily GSC KPI (uyBDgQqkyq0WNqOz) active=True + last 3 executions all success (12-15/16/17 02:00Z). seo_query_daily_kpi MAX sudbury+fortmac BOTH 2026-12-14 (3d lag <4d FRESH [[gsc-privacy]]); rank_tracking gsc MAX 2026-12-14T10Z Mon weekly-fed [[rank-weekly]]. tarzantrimming.ca = 0 rows (expected: own-domain GSC-blind, DNS-TXT unverified blocker 6a). 0 flag.
+
+**(e)** cannibalization N/A own-domain GSC-blind (0 rows) -> 14/14 distinct-title proxy clean [[cannibal-gap]].
+
+**Cascade below P0 doubly-foreclosed (GSC-blind + content-blocked):** P-PIPELINE human 0 undrafted [x]approve; AUTO self-feed GSC-dead (0 rows); seeded pool exhausted (C1/C2/C3 drafted, C4 "tree pruning cost" pricing-gated Step-E escalated on file, C5 storm-cleanup durable NO-GO, 4-city permit posts all drafted); P-EXPAND/P-REFRESH 0 tarzan rows; P1 cron-doable = none (GSC-TXT verify + Step-E price topics = Suroy/Nathan hands, on file). P3-P5 maxed.
+
+**NO-SHIP:** 0 issues / 0 fixes / 0 new MORNING_TASKS (GSC-TXT verify + Step-E price-gated topics + SKILL.md tarzan-ACTIVE drift ALL durable + on file, re-flag=churn [[durable-noge]]/[[nogo-readfirst]]). $0 DfS (HR7) / 0 n8n-Supabase-GHL writes (HR1-2). Binding constraint = Suroy/Nathan DNS-TXT GSC verification, not cron-doable. Next: tarzan P0 re-elig ~T13:06 12-17; an ACTIVE P0 (sudbury re-elig ~T22:13 12-16 / fortmac ~T12:02 12-17); or a due FROZEN HC.
